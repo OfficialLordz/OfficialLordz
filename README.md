@@ -2,19 +2,19 @@
 
 Creative Technologist & Founder, LORD_Z Media Productions | AI Evaluation, Audio Production, Content Operations & Sound Design | Nigerian English/Pidgin QA
 
-I help AI systems hear, see and judge more accurately — and I build the audio and content those systems are judged against. Based in Nigeria, working remotely with international teams.
+I evaluate AI output, and I create audio and media too. That combination matters to me: I know how the work is made, so I can hear and see where a system gets it wrong. I am based in Nigeria and work remotely with international teams.
 
-## What I do
+## My work
 
-- AI evaluation and annotation: 2+ years direct, including 1,000+ video action annotations and audio expert workflows; broader digital content evaluation and QA since 2021.
-- Nigerian English and Pidgin QA for speech, voice and conversational systems.
-- Audio production through LORD_Z Media Productions (founded 2019): production, recording, vocal production, mixing/mastering, sound design and arrangement.
-- Data work in Python and Pandas, with data-quality checks and documented limitations.
+- AI evaluation and annotation for over two years, including 1,000+ video action annotations and audio expert workflows. I have also done digital content evaluation and QA since 2021.
+- Nigerian English and Pidgin QA for speech, voice and conversational systems. Tone, timing and context are not small details to the people using these systems.
+- LORD_Z Media Productions, which I founded in 2019: music production, recording, vocal production, mixing, mastering, sound design and arrangement.
+- Python and Pandas for data analysis, with the checks, assumptions and limitations written down clearly.
 
 ## Featured work
 
-- [Inventory Shortage Analysis](https://github.com/OfficialLordz/inventory-shortage-analysis) — reproducible Python/Pandas investigation of inventory discrepancies in synthetic data: shortage estimation, timing sensitivity, data-quality checks.
-- [Master portfolio](https://drive.google.com/drive/folders/1cSpVjXwHdKib7avmxw_BDOldOO5xOr8K) — creative and production work samples.
+- [Inventory Shortage Analysis](https://github.com/OfficialLordz/inventory-shortage-analysis) — my Python and Pandas investigation of inventory discrepancies in synthetic data, including shortage estimation, timing sensitivity and data-quality checks.
+- [Master portfolio](https://drive.google.com/drive/folders/1cSpVjXwHdKib7avmxw_BDOldOO5xOr8K) — selected creative and production work.
 
 ## Education
 
