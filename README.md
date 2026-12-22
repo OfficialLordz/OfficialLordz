@@ -1,16 +1,14 @@
-## Hi there 👋
+# NWAKAMMA CHIDUBEM VICTOR
 
-<!--
-**OfficialLordz/OfficialLordz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative Technologist & Founder, LORD_Z Media Productions | AI Evaluation, Audio Production, Content Operations & Sound Design | Nigerian English/Pidgin QA
 
-Here are some ideas to get you started:
+Based in Nigeria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+- [Inventory Shortage Analysis](https://github.com/OfficialLordz/inventory-shortage-analysis)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/chidubem-nwakamma-a830a8249)
+- [GitHub](https://github.com/OfficialLordz)
