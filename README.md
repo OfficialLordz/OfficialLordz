@@ -1,28 +1,33 @@
 # NWAKAMMA CHIDUBEM VICTOR
 
-Creative Technologist & Founder, LORD_Z Media Productions | AI Evaluation, Audio Production, Content Operations & Sound Design | Nigerian English/Pidgin QA
+**AI Evaluation & Quality Assurance Specialist | Creative Technologist & Founder, LORD_Z Media Productions**
 
-I evaluate AI output, and I create audio and media too. That combination matters to me: I know how the work is made, so I can hear and see where a system gets it wrong. I am based in Nigeria and work remotely with international teams.
+I evaluate AI responses, audio and video outputs against explicit guidelines and rubrics — 1,000+ video action annotations, structured feedback, error detection — and I have directed LORD_Z Media Productions, a six-division media organisation, since 2019.
 
-## My work
+Quality assurance is the thread through my work: AI evaluation, document and spreadsheet QA, educational assessment, audio QA and creative production, every output judged against explicit criteria with measurable results. I direct product builds from specification to acceptance testing, including a 40-page website passing browser QA 103/103 across desktop and mobile, in-browser audio QA tooling that corrected clipping from 214 samples to 0 at exactly −1.0 dBTP, and transcription and harmony visualisations with test suites at 113/113 and 65/65.
 
-- AI evaluation and annotation for over two years, including 1,000+ video action annotations and audio expert workflows. I have also done digital content evaluation and QA since 2021.
-- Nigerian English and Pidgin QA for speech, voice and conversational systems. Tone, timing and context are not small details to the people using these systems.
-- LORD_Z Media Productions, which I founded in 2019: music production, recording, vocal production, mixing, mastering, sound design and arrangement.
-- Python and Pandas for data analysis, with the checks, assumptions and limitations written down clearly.
+Based in Nigeria, working fully remotely with international clients. Native Nigerian Pidgin speaker, fluent English.
 
-## Featured work
+## Specialisations
 
-- [Inventory Shortage Analysis](https://github.com/OfficialLordz/inventory-shortage-analysis) — my Python and Pandas investigation of inventory discrepancies in synthetic data, including shortage estimation, timing sensitivity and data-quality checks.
-- [Master portfolio](https://drive.google.com/drive/folders/1cSpVjXwHdKib7avmxw_BDOldOO5xOr8K) — selected creative and production work.
+- **AI Evaluation & Quality Assurance** — rubric compliance, error detection, structured feedback, annotation QA, Nigerian English and Pidgin QA; digital content evaluation and QA since 2021.
+- **Creative Direction & Information Design** — brand identity, campaign collateral, presentation design and data visualisation; producer, keyboardist and sound designer since 2017, with 390+ audio projects and 300+ recordings delivered.
+- **Operations & Data** — SOP systems, pipeline registers and KPI reporting across six divisions; reproducible Python and Pandas analysis with documented limitations a reviewer can rerun.
 
-## Education
+## Featured evidence
+
+- [Inventory Shortage Analysis](https://github.com/OfficialLordz/inventory-shortage-analysis) — reproducible Python and Pandas investigation: data cleaning, audit checks, shortage estimation and timing-sensitivity comparison, with source-data hashes and outputs that regenerate on rerun.
+- [LORD_Z Media Productions](https://lord-z-website.pages.dev/) — six divisions, released music, published books and portfolio evidence, one founder accountable for all six.
+- [Master portfolio](https://drive.google.com/drive/folders/1cSpVjXwHdKib7avmxw_BDOldOO5xOr8K) — selected creative, production, design and teaching work.
+
+## Education and credentials
 
 - BSc Computer Science — University of the People, 2024–2028
-- BSc Statistics — FUNAAB, 2025–2029
+- BSc Statistics — Federal University of Agriculture, Abeokuta, 2025–2029
+- Mercor Mastering Model Mechanics Certificate (2026) · micro1 Certified Talent (2026)
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/chidubem-nwakamma-a830a8249)
-- [Himalayas](https://himalayas.app/@chidubemvictornwakam)
 - [Instagram](https://www.instagram.com/lord_zmusic)
+- Professional enquiries via the LORD_Z website or LinkedIn.
